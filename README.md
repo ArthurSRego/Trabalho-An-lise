@@ -48,3 +48,8 @@
 - Escopo implementado, casos de uso, regras, perfis e limitações conhecidas.
 - Arquitetura, organização dos pacotes, padrões e registros de decisão.
 - Links para UML, matriz de rastreabilidade, resultados dos testes e registro de uso de IA.
+
+- UML:<img width="7750" height="3808" alt="mercadinho-uml" src="https://github.com/user-attachments/assets/6a0ca757-0d66-4159-9739-18a16b79d8a8" />
+
+
+
