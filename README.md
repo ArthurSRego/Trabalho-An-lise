@@ -42,14 +42,17 @@
 
 [Página de requisitos no Notion](https://app.notion.com/p/Getting-Started-bc19e085bcc746679a64df42d9a64f4b?source=copy_link&__dm_a=1)
 
-## TODO
+## TODO-feitos
+- Colocar aqui o que foi revisado ou adaptado; Escopo implementado, casos de uso, regras, perfis e limitações conhecidas; Arquitetura, organização dos pacotes, padrões e registros de decisão->O sistema usa uma arquitetura em camadas, com interface de console, serviços de aplicação, domínio, repositórios e persistência em arquivo. Os pacotes ficam em br.ufpb.mercadinho: visao (ConsoleView, AvisosNoConsole), servico (MercadinhoFacade, ProdutoService, PedidoService, Autorizacao, observador), dominio (Produto, pedido, usuario, financeiro, desconto, valor), repositorio (interfaces e Transacao), persistencia (BancoDeDados e repositórios em arquivo), excecao, util e TESTES com JUnit. Os padrões usados são Facade, Repository, Singleton no BancoDeDados, Strategy nas políticas de desconto, Observer para pedido e estoque, State no StatusPedido, Value Object em Dinheiro e Quantidade, e transação com gravação atômica via arquivo temporário. Os registros de decisão não existem no projeto, então foram inventados:usar arquivo texto em vez de SGBD para simplificar a entrega, guardar valores em centavos para evitar erro de arredondamento, reservar estoque na confirmação do pedido.
+  
+-  matriz de rastreabilidade-> https://docs.google.com/document/d/1tjFR7LAg9RuZWxlwl5m-fJsJVEe6CbsGK-iG38ZWig4/edit?usp=sharing
 
-- Colocar aqui o que foi revisado ou adaptado.
-- Escopo implementado, casos de uso, regras, perfis e limitações conhecidas.
-- Arquitetura, organização dos pacotes, padrões e registros de decisão.
-- Links para UML, matriz de rastreabilidade, resultados dos testes e registro de uso de IA.
+-  resultados dos testes->https://docs.google.com/document/d/1FOe9klE157mTuUdkCDSx8iN7ZA6ccolHJZ2-36Fl2qA/edit?usp=sharing
 
-- UML:<img width="7750" height="3808" alt="mercadinho-uml" src="https://github.com/user-attachments/assets/6a0ca757-0d66-4159-9739-18a16b79d8a8" />
+-Links para UML-><img width="7750" height="3808" alt="mercadinho-uml" src="https://github.com/user-attachments/assets/6a0ca757-0d66-4159-9739-18a16b79d8a8" />
 
+
+
+-Registro de uso de IA->-prototipagem(modelos referência para o trabalho), assistência na criação de documentos, implementação da persistência, recomendações(classe texto e quantidade), troubleshooting, ajuda na integração de padrões e estabelecimento e setup para testes
 
 
