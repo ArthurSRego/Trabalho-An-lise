@@ -37,9 +37,6 @@ public class BancoDeDados implements Transacao {
             "numero;numero_pedido;valor_centavos;status"
     };
 
-    // ------------------------------------------------------------------
-    // SINGLETON
-    // ------------------------------------------------------------------
 
     private static BancoDeDados instancia;
 

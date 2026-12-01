@@ -54,7 +54,6 @@ public class ProdutoRepositorioArquivo implements ProdutoRepositorio {
                 + ";" + produto.getEstoqueMinimo().getValor();
     }
 
-    /** Cada leitura cria um objeto NOVO: mexer nele não altera o arquivo até chamar salvar(). */
     private Produto deLinha(String linha) {
         String[] campos = BancoDeDados.separarCampos(linha, 6, BancoDeDados.TABELA_PRODUTOS);
         try {
